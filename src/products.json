@@ -1,0 +1,1871 @@
+[
+    {
+        "id": 1,
+        "title": "Wireless Headphones",
+        "price": 59.99,
+        "image": "https://placehold.co/200?text=Electronics",
+        "category": "Electronics"
+    },
+    {
+        "id": 2,
+        "title": "Bluetooth Speaker",
+        "price": 39.99,
+        "image": "https://placehold.co/200?text=Electronics",
+        "category": "Electronics"
+    },
+    {
+        "id": 3,
+        "title": "Gaming Mouse",
+        "price": 29.99,
+        "image": "https://placehold.co/200?text=Electronics",
+        "category": "Electronics"
+    },
+    {
+        "id": 4,
+        "title": "Mechanical Keyboard",
+        "price": 79.99,
+        "image": "https://placehold.co/200?text=Electronics",
+        "category": "Electronics"
+    },
+    {
+        "id": 5,
+        "title": "4K Monitor",
+        "price": 249.99,
+        "image": "https://placehold.co/200?text=Electronics",
+        "category": "Electronics"
+    },
+    {
+        "id": 6,
+        "title": "USB-C Charger",
+        "price": 19.99,
+        "image": "https://placehold.co/200?text=Electronics",
+        "category": "Electronics"
+    },
+    {
+        "id": 7,
+        "title": "Portable SSD 1TB",
+        "price": 89.99,
+        "image": "https://placehold.co/200?text=Electronics",
+        "category": "Electronics"
+    },
+    {
+        "id": 8,
+        "title": "Smartwatch Series 5",
+        "price": 199.99,
+        "image": "https://placehold.co/200?text=Electronics",
+        "category": "Electronics"
+    },
+    {
+        "id": 9,
+        "title": "Noise Cancelling Earbuds",
+        "price": 49.99,
+        "image": "https://placehold.co/200?text=Electronics",
+        "category": "Electronics"
+    },
+    {
+        "id": 10,
+        "title": "Laptop Stand",
+        "price": 24.99,
+        "image": "https://placehold.co/200?text=Electronics",
+        "category": "Electronics"
+    },
+    {
+        "id": 11,
+        "title": "Wireless Charging Pad",
+        "price": 22.99,
+        "image": "https://placehold.co/200?text=Electronics",
+        "category": "Electronics"
+    },
+    {
+        "id": 12,
+        "title": "1080p Web Camera",
+        "price": 34.99,
+        "image": "https://placehold.co/200?text=Electronics",
+        "category": "Electronics"
+    },
+    {
+        "id": 13,
+        "title": "Bluetooth Keyboard",
+        "price": 27.99,
+        "image": "https://placehold.co/200?text=Electronics",
+        "category": "Electronics"
+    },
+    {
+        "id": 14,
+        "title": "Smart Home Plug",
+        "price": 14.99,
+        "image": "https://placehold.co/200?text=Electronics",
+        "category": "Electronics"
+    },
+    {
+        "id": 15,
+        "title": "LED Light Strip",
+        "price": 16.99,
+        "image": "https://placehold.co/200?text=Electronics",
+        "category": "Electronics"
+    },
+    {
+        "id": 16,
+        "title": "Wireless Router AX3000",
+        "price": 129.99,
+        "image": "https://placehold.co/200?text=Electronics",
+        "category": "Electronics"
+    },
+    {
+        "id": 17,
+        "title": "Portable Projector",
+        "price": 149.99,
+        "image": "https://placehold.co/200?text=Electronics",
+        "category": "Electronics"
+    },
+    {
+        "id": 18,
+        "title": "Noise Meter",
+        "price": 18.99,
+        "image": "https://placehold.co/200?text=Electronics",
+        "category": "Electronics"
+    },
+    {
+        "id": 19,
+        "title": "Smart Doorbell Camera",
+        "price": 89.99,
+        "image": "https://placehold.co/200?text=Electronics",
+        "category": "Electronics"
+    },
+    {
+        "id": 20,
+        "title": "VR Headset Lite",
+        "price": 159.99,
+        "image": "https://placehold.co/200?text=Electronics",
+        "category": "Electronics"
+    },
+    {
+        "id": 21,
+        "title": "Men's Cotton T-Shirt",
+        "price": 14.99,
+        "image": "https://placehold.co/200?text=Clothing",
+        "category": "Clothing"
+    },
+    {
+        "id": 22,
+        "title": "Women's Hoodie",
+        "price": 29.99,
+        "image": "https://placehold.co/200?text=Clothing",
+        "category": "Clothing"
+    },
+    {
+        "id": 23,
+        "title": "Running Shoes",
+        "price": 59.99,
+        "image": "https://placehold.co/200?text=Clothing",
+        "category": "Clothing"
+    },
+    {
+        "id": 24,
+        "title": "Baseball Cap",
+        "price": 12.99,
+        "image": "https://placehold.co/200?text=Clothing",
+        "category": "Clothing"
+    },
+    {
+        "id": 25,
+        "title": "Winter Jacket",
+        "price": 89.99,
+        "image": "https://placehold.co/200?text=Clothing",
+        "category": "Clothing"
+    },
+    {
+        "id": 26,
+        "title": "Slim Fit Jeans",
+        "price": 39.99,
+        "image": "https://placehold.co/200?text=Clothing",
+        "category": "Clothing"
+    },
+    {
+        "id": 27,
+        "title": "Socks (5 Pack)",
+        "price": 9.99,
+        "image": "https://placehold.co/200?text=Clothing",
+        "category": "Clothing"
+    },
+    {
+        "id": 28,
+        "title": "Men's Dress Shirt",
+        "price": 24.99,
+        "image": "https://placehold.co/200?text=Clothing",
+        "category": "Clothing"
+    },
+    {
+        "id": 29,
+        "title": "Women's Leggings",
+        "price": 19.99,
+        "image": "https://placehold.co/200?text=Clothing",
+        "category": "Clothing"
+    },
+    {
+        "id": 30,
+        "title": "Sports Shorts",
+        "price": 17.99,
+        "image": "https://placehold.co/200?text=Clothing",
+        "category": "Clothing"
+    },
+    {
+        "id": 31,
+        "title": "Men's Polo Shirt",
+        "price": 21.99,
+        "image": "https://placehold.co/200?text=Clothing",
+        "category": "Clothing"
+    },
+    {
+        "id": 32,
+        "title": "Women's Summer Dress",
+        "price": 34.99,
+        "image": "https://placehold.co/200?text=Clothing",
+        "category": "Clothing"
+    },
+    {
+        "id": 33,
+        "title": "Unisex Sweatpants",
+        "price": 22.99,
+        "image": "https://placehold.co/200?text=Clothing",
+        "category": "Clothing"
+    },
+    {
+        "id": 34,
+        "title": "Men's Leather Belt",
+        "price": 15.99,
+        "image": "https://placehold.co/200?text=Clothing",
+        "category": "Clothing"
+    },
+    {
+        "id": 35,
+        "title": "Women's Cardigan",
+        "price": 27.99,
+        "image": "https://placehold.co/200?text=Clothing",
+        "category": "Clothing"
+    },
+    {
+        "id": 36,
+        "title": "Training Tank Top",
+        "price": 11.99,
+        "image": "https://placehold.co/200?text=Clothing",
+        "category": "Clothing"
+    },
+    {
+        "id": 37,
+        "title": "Men's Swim Trunks",
+        "price": 18.99,
+        "image": "https://placehold.co/200?text=Clothing",
+        "category": "Clothing"
+    },
+    {
+        "id": 38,
+        "title": "Women's Sports Bra",
+        "price": 16.99,
+        "image": "https://placehold.co/200?text=Clothing",
+        "category": "Clothing"
+    },
+    {
+        "id": 39,
+        "title": "Kids' Pajama Set",
+        "price": 14.49,
+        "image": "https://placehold.co/200?text=Clothing",
+        "category": "Clothing"
+    },
+    {
+        "id": 40,
+        "title": "Men's Hoodie Classic",
+        "price": 32.99,
+        "image": "https://placehold.co/200?text=Clothing",
+        "category": "Clothing"
+    },
+    {
+        "id": 41,
+        "title": "Stainless Steel Water Bottle",
+        "price": 14.99,
+        "image": "https://placehold.co/200?text=Home",
+        "category": "Home"
+    },
+    {
+        "id": 42,
+        "title": "Ceramic Mug",
+        "price": 7.99,
+        "image": "https://placehold.co/200?text=Home",
+        "category": "Home"
+    },
+    {
+        "id": 43,
+        "title": "Throw Blanket",
+        "price": 24.99,
+        "image": "https://placehold.co/200?text=Home",
+        "category": "Home"
+    },
+    {
+        "id": 44,
+        "title": "Memory Foam Pillow",
+        "price": 29.99,
+        "image": "https://placehold.co/200?text=Home",
+        "category": "Home"
+    },
+    {
+        "id": 45,
+        "title": "LED Desk Lamp",
+        "price": 19.99,
+        "image": "https://placehold.co/200?text=Home",
+        "category": "Home"
+    },
+    {
+        "id": 46,
+        "title": "Non-stick Frying Pan",
+        "price": 22.99,
+        "image": "https://placehold.co/200?text=Home",
+        "category": "Home"
+    },
+    {
+        "id": 47,
+        "title": "Kitchen Knife Set",
+        "price": 34.99,
+        "image": "https://placehold.co/200?text=Home",
+        "category": "Home"
+    },
+    {
+        "id": 48,
+        "title": "Bath Towels (4 Pack)",
+        "price": 27.99,
+        "image": "https://placehold.co/200?text=Home",
+        "category": "Home"
+    },
+    {
+        "id": 49,
+        "title": "Laundry Basket",
+        "price": 12.99,
+        "image": "https://placehold.co/200?text=Home",
+        "category": "Home"
+    },
+    {
+        "id": 50,
+        "title": "Wall Clock",
+        "price": 18.99,
+        "image": "https://placehold.co/200?text=Home",
+        "category": "Home"
+    },
+    {
+        "id": 51,
+        "title": "Yoga Mat",
+        "price": 21.99,
+        "image": "https://placehold.co/200?text=Sports",
+        "category": "Sports"
+    },
+    {
+        "id": 52,
+        "title": "Adjustable Dumbbells",
+        "price": 79.99,
+        "image": "https://placehold.co/200?text=Sports",
+        "category": "Sports"
+    },
+    {
+        "id": 53,
+        "title": "Tennis Racket",
+        "price": 49.99,
+        "image": "https://placehold.co/200?text=Sports",
+        "category": "Sports"
+    },
+    {
+        "id": 54,
+        "title": "Soccer Ball",
+        "price": 19.99,
+        "image": "https://placehold.co/200?text=Sports",
+        "category": "Sports"
+    },
+    {
+        "id": 55,
+        "title": "Running Backpack",
+        "price": 34.99,
+        "image": "https://placehold.co/200?text=Sports",
+        "category": "Sports"
+    },
+    {
+        "id": 56,
+        "title": "Cycling Gloves",
+        "price": 14.99,
+        "image": "https://placehold.co/200?text=Sports",
+        "category": "Sports"
+    },
+    {
+        "id": 57,
+        "title": "Basketball",
+        "price": 24.99,
+        "image": "https://placehold.co/200?text=Sports",
+        "category": "Sports"
+    },
+    {
+        "id": 58,
+        "title": "Resistance Bands Set",
+        "price": 17.99,
+        "image": "https://placehold.co/200?text=Sports",
+        "category": "Sports"
+    },
+    {
+        "id": 59,
+        "title": "Swim Goggles",
+        "price": 12.99,
+        "image": "https://placehold.co/200?text=Sports",
+        "category": "Sports"
+    },
+    {
+        "id": 60,
+        "title": "Hiking Boots",
+        "price": 69.99,
+        "image": "https://placehold.co/200?text=Sports",
+        "category": "Sports"
+    },
+    {
+        "id": 61,
+        "title": "Mystery Novel",
+        "price": 9.99,
+        "image": "https://placehold.co/200?text=Books",
+        "category": "Books"
+    },
+    {
+        "id": 62,
+        "title": "Science Fiction Adventure",
+        "price": 12.99,
+        "image": "https://placehold.co/200?text=Books",
+        "category": "Books"
+    },
+    {
+        "id": 63,
+        "title": "Self-Help Guide",
+        "price": 14.99,
+        "image": "https://placehold.co/200?text=Books",
+        "category": "Books"
+    },
+    {
+        "id": 64,
+        "title": "Cookbook Essentials",
+        "price": 19.99,
+        "image": "https://placehold.co/200?text=Books",
+        "category": "Books"
+    },
+    {
+        "id": 65,
+        "title": "Children's Storybook",
+        "price": 7.99,
+        "image": "https://placehold.co/200?text=Books",
+        "category": "Books"
+    },
+    {
+        "id": 66,
+        "title": "Historical Biography",
+        "price": 16.99,
+        "image": "https://placehold.co/200?text=Books",
+        "category": "Books"
+    },
+    {
+        "id": 67,
+        "title": "Fantasy Epic",
+        "price": 13.99,
+        "image": "https://placehold.co/200?text=Books",
+        "category": "Books"
+    },
+    {
+        "id": 68,
+        "title": "Business Strategy Book",
+        "price": 18.99,
+        "image": "https://placehold.co/200?text=Books",
+        "category": "Books"
+    },
+    {
+        "id": 69,
+        "title": "Poetry Collection",
+        "price": 8.99,
+        "image": "https://placehold.co/200?text=Books",
+        "category": "Books"
+    },
+    {
+        "id": 70,
+        "title": "Art & Design Book",
+        "price": 22.99,
+        "image": "https://placehold.co/200?text=Books",
+        "category": "Books"
+    },
+    {
+        "id": 71,
+        "title": "Dog Leash",
+        "price": 11.99,
+        "image": "https://placehold.co/200?text=Pets",
+        "category": "Pets"
+    },
+    {
+        "id": 72,
+        "title": "Cat Scratching Post",
+        "price": 29.99,
+        "image": "https://placehold.co/200?text=Pets",
+        "category": "Pets"
+    },
+    {
+        "id": 73,
+        "title": "Pet Bed",
+        "price": 24.99,
+        "image": "https://placehold.co/200?text=Pets",
+        "category": "Pets"
+    },
+    {
+        "id": 74,
+        "title": "Dog Chew Toys (3 Pack)",
+        "price": 14.99,
+        "image": "https://placehold.co/200?text=Pets",
+        "category": "Pets"
+    },
+    {
+        "id": 75,
+        "title": "Cat Litter Box",
+        "price": 19.99,
+        "image": "https://placehold.co/200?text=Pets",
+        "category": "Pets"
+    },
+    {
+        "id": 76,
+        "title": "Bird Feeder",
+        "price": 12.99,
+        "image": "https://placehold.co/200?text=Pets",
+        "category": "Pets"
+    },
+    {
+        "id": 77,
+        "title": "Aquarium Starter Kit",
+        "price": 49.99,
+        "image": "https://placehold.co/200?text=Pets",
+        "category": "Pets"
+    },
+    {
+        "id": 78,
+        "title": "Dog Shampoo",
+        "price": 9.99,
+        "image": "https://placehold.co/200?text=Pets",
+        "category": "Pets"
+    },
+    {
+        "id": 79,
+        "title": "Cat Food Bowl",
+        "price": 6.99,
+        "image": "https://placehold.co/200?text=Pets",
+        "category": "Pets"
+    },
+    {
+        "id": 80,
+        "title": "Hamster Cage",
+        "price": 34.99,
+        "image": "https://placehold.co/200?text=Pets",
+        "category": "Pets"
+    },
+    {
+        "id": 81,
+        "title": "Face Moisturizer",
+        "price": 14.99,
+        "image": "https://placehold.co/200?text=Beauty",
+        "category": "Beauty"
+    },
+    {
+        "id": 82,
+        "title": "Hair Conditioner",
+        "price": 9.99,
+        "image": "https://placehold.co/200?text=Beauty",
+        "category": "Beauty"
+    },
+    {
+        "id": 83,
+        "title": "Makeup Brush Set",
+        "price": 19.99,
+        "image": "https://placehold.co/200?text=Beauty",
+        "category": "Beauty"
+    },
+    {
+        "id": 84,
+        "title": "Perfume Spray",
+        "price": 29.99,
+        "image": "https://placehold.co/200?text=Beauty",
+        "category": "Beauty"
+    },
+    {
+        "id": 85,
+        "title": "Lip Balm Pack",
+        "price": 5.99,
+        "image": "https://placehold.co/200?text=Beauty",
+        "category": "Beauty"
+    },
+    {
+        "id": 86,
+        "title": "Nail Polish Set",
+        "price": 12.99,
+        "image": "https://placehold.co/200?text=Beauty",
+        "category": "Beauty"
+    },
+    {
+        "id": 87,
+        "title": "Face Mask (5 Pack)",
+        "price": 10.99,
+        "image": "https://placehold.co/200?text=Beauty",
+        "category": "Beauty"
+    },
+    {
+        "id": 88,
+        "title": "Hair Dryer",
+        "price": 24.99,
+        "image": "https://placehold.co/200?text=Beauty",
+        "category": "Beauty"
+    },
+    {
+        "id": 89,
+        "title": "Body Lotion",
+        "price": 8.99,
+        "image": "https://placehold.co/200?text=Beauty",
+        "category": "Beauty"
+    },
+    {
+        "id": 90,
+        "title": "Makeup Organizer",
+        "price": 17.99,
+        "image": "https://placehold.co/200?text=Beauty",
+        "category": "Beauty"
+    },
+    {
+        "id": 91,
+        "title": "Toy Building Blocks",
+        "price": 19.99,
+        "image": "https://placehold.co/200?text=Toys",
+        "category": "Toys"
+    },
+    {
+        "id": 92,
+        "title": "Remote Control Car",
+        "price": 29.99,
+        "image": "https://placehold.co/200?text=Toys",
+        "category": "Toys"
+    },
+    {
+        "id": 93,
+        "title": "Dollhouse Set",
+        "price": 39.99,
+        "image": "https://placehold.co/200?text=Toys",
+        "category": "Toys"
+    },
+    {
+        "id": 94,
+        "title": "Puzzle 1000 Pieces",
+        "price": 14.99,
+        "image": "https://placehold.co/200?text=Toys",
+        "category": "Toys"
+    },
+    {
+        "id": 95,
+        "title": "Kids' Art Kit",
+        "price": 12.99,
+        "image": "https://placehold.co/200?text=Toys",
+        "category": "Toys"
+    },
+    {
+        "id": 96,
+        "title": "Action Figure",
+        "price": 9.99,
+        "image": "https://placehold.co/200?text=Toys",
+        "category": "Toys"
+    },
+    {
+        "id": 97,
+        "title": "Board Game Classic",
+        "price": 22.99,
+        "image": "https://placehold.co/200?text=Toys",
+        "category": "Toys"
+    },
+    {
+        "id": 98,
+        "title": "Kids' Scooter",
+        "price": 34.99,
+        "image": "https://placehold.co/200?text=Toys",
+        "category": "Toys"
+    },
+    {
+        "id": 99,
+        "title": "Stuffed Animal Bear",
+        "price": 11.99,
+        "image": "https://placehold.co/200?text=Toys",
+        "category": "Toys"
+    },
+    {
+        "id": 100,
+        "title": "Water Gun",
+        "price": 8.99,
+        "image": "https://placehold.co/200?text=Toys",
+        "category": "Toys"
+    },
+    {
+        "id": 101,
+        "title": "Car Phone Mount",
+        "price": 13.99,
+        "image": "https://placehold.co/200?text=Automotive",
+        "category": "Automotive"
+    },
+    {
+        "id": 102,
+        "title": "Windshield Sun Shade",
+        "price": 17.99,
+        "image": "https://placehold.co/200?text=Automotive",
+        "category": "Automotive"
+    },
+    {
+        "id": 103,
+        "title": "Car Vacuum Cleaner",
+        "price": 29.99,
+        "image": "https://placehold.co/200?text=Automotive",
+        "category": "Automotive"
+    },
+    {
+        "id": 104,
+        "title": "Tire Pressure Gauge",
+        "price": 8.99,
+        "image": "https://placehold.co/200?text=Automotive",
+        "category": "Automotive"
+    },
+    {
+        "id": 105,
+        "title": "Car Cleaning Kit",
+        "price": 24.99,
+        "image": "https://placehold.co/200?text=Automotive",
+        "category": "Automotive"
+    },
+    {
+        "id": 106,
+        "title": "LED Headlight Bulbs",
+        "price": 34.99,
+        "image": "https://placehold.co/200?text=Automotive",
+        "category": "Automotive"
+    },
+    {
+        "id": 107,
+        "title": "Car Seat Covers",
+        "price": 39.99,
+        "image": "https://placehold.co/200?text=Automotive",
+        "category": "Automotive"
+    },
+    {
+        "id": 108,
+        "title": "Dashboard Camera",
+        "price": 59.99,
+        "image": "https://placehold.co/200?text=Automotive",
+        "category": "Automotive"
+    },
+    {
+        "id": 109,
+        "title": "Car Air Freshener",
+        "price": 5.99,
+        "image": "https://placehold.co/200?text=Automotive",
+        "category": "Automotive"
+    },
+    {
+        "id": 110,
+        "title": "Portable Jump Starter",
+        "price": 69.99,
+        "image": "https://placehold.co/200?text=Automotive",
+        "category": "Automotive"
+    },
+    {
+        "id": 111,
+        "title": "Baby Stroller",
+        "price": 89.99,
+        "image": "https://placehold.co/200?text=Baby",
+        "category": "Baby"
+    },
+    {
+        "id": 112,
+        "title": "Baby Bottle Set",
+        "price": 14.99,
+        "image": "https://placehold.co/200?text=Baby",
+        "category": "Baby"
+    },
+    {
+        "id": 113,
+        "title": "Baby Monitor",
+        "price": 49.99,
+        "image": "https://placehold.co/200?text=Baby",
+        "category": "Baby"
+    },
+    {
+        "id": 114,
+        "title": "Diaper Bag",
+        "price": 29.99,
+        "image": "https://placehold.co/200?text=Baby",
+        "category": "Baby"
+    },
+    {
+        "id": 115,
+        "title": "Baby Wipes (6 Pack)",
+        "price": 12.99,
+        "image": "https://placehold.co/200?text=Baby",
+        "category": "Baby"
+    },
+    {
+        "id": 116,
+        "title": "Baby Bath Tub",
+        "price": 19.99,
+        "image": "https://placehold.co/200?text=Baby",
+        "category": "Baby"
+    },
+    {
+        "id": 117,
+        "title": "Baby Carrier",
+        "price": 34.99,
+        "image": "https://placehold.co/200?text=Baby",
+        "category": "Baby"
+    },
+    {
+        "id": 118,
+        "title": "Pacifier Set",
+        "price": 6.99,
+        "image": "https://placehold.co/200?text=Baby",
+        "category": "Baby"
+    },
+    {
+        "id": 119,
+        "title": "Baby Blanket",
+        "price": 11.99,
+        "image": "https://placehold.co/200?text=Baby",
+        "category": "Baby"
+    },
+    {
+        "id": 120,
+        "title": "Baby High Chair",
+        "price": 59.99,
+        "image": "https://placehold.co/200?text=Baby",
+        "category": "Baby"
+    },
+    {
+        "id": 121,
+        "title": "Garden Hose",
+        "price": 19.99,
+        "image": "https://placehold.co/200?text=Garden",
+        "category": "Garden"
+    },
+    {
+        "id": 122,
+        "title": "Plant Pot Set",
+        "price": 14.99,
+        "image": "https://placehold.co/200?text=Garden",
+        "category": "Garden"
+    },
+    {
+        "id": 123,
+        "title": "Garden Shovel",
+        "price": 9.99,
+        "image": "https://placehold.co/200?text=Garden",
+        "category": "Garden"
+    },
+    {
+        "id": 124,
+        "title": "Watering Can",
+        "price": 12.99,
+        "image": "https://placehold.co/200?text=Garden",
+        "category": "Garden"
+    },
+    {
+        "id": 125,
+        "title": "Outdoor Solar Lights",
+        "price": 22.99,
+        "image": "https://placehold.co/200?text=Garden",
+        "category": "Garden"
+    },
+    {
+        "id": 126,
+        "title": "Garden Gloves",
+        "price": 7.99,
+        "image": "https://placehold.co/200?text=Garden",
+        "category": "Garden"
+    },
+    {
+        "id": 127,
+        "title": "Hedge Trimmer",
+        "price": 49.99,
+        "image": "https://placehold.co/200?text=Garden",
+        "category": "Garden"
+    },
+    {
+        "id": 128,
+        "title": "Plant Soil Mix",
+        "price": 8.99,
+        "image": "https://placehold.co/200?text=Garden",
+        "category": "Garden"
+    },
+    {
+        "id": 129,
+        "title": "Garden Rake",
+        "price": 11.99,
+        "image": "https://placehold.co/200?text=Garden",
+        "category": "Garden"
+    },
+    {
+        "id": 130,
+        "title": "Outdoor Thermometer",
+        "price": 13.99,
+        "image": "https://placehold.co/200?text=Garden",
+        "category": "Garden"
+    },
+    {
+        "id": 131,
+        "title": "Office Chair",
+        "price": 79.99,
+        "image": "https://placehold.co/200?text=Office",
+        "category": "Office"
+    },
+    {
+        "id": 132,
+        "title": "Desk Organizer",
+        "price": 14.99,
+        "image": "https://placehold.co/200?text=Office",
+        "category": "Office"
+    },
+    {
+        "id": 133,
+        "title": "Notebook Pack (3)",
+        "price": 9.99,
+        "image": "https://placehold.co/200?text=Office",
+        "category": "Office"
+    },
+    {
+        "id": 134,
+        "title": "Ballpoint Pens (12 Pack)",
+        "price": 5.99,
+        "image": "https://placehold.co/200?text=Office",
+        "category": "Office"
+    },
+    {
+        "id": 135,
+        "title": "Desk Lamp",
+        "price": 19.99,
+        "image": "https://placehold.co/200?text=Office",
+        "category": "Office"
+    },
+    {
+        "id": 136,
+        "title": "Office Drawer Unit",
+        "price": 39.99,
+        "image": "https://placehold.co/200?text=Office",
+        "category": "Office"
+    },
+    {
+        "id": 137,
+        "title": "Whiteboard",
+        "price": 24.99,
+        "image": "https://placehold.co/200?text=Office",
+        "category": "Office"
+    },
+    {
+        "id": 138,
+        "title": "Stapler Set",
+        "price": 8.99,
+        "image": "https://placehold.co/200?text=Office",
+        "category": "Office"
+    },
+    {
+        "id": 139,
+        "title": "Office Paper Ream",
+        "price": 6.99,
+        "image": "https://placehold.co/200?text=Office",
+        "category": "Office"
+    },
+    {
+        "id": 140,
+        "title": "Desk Mat",
+        "price": 12.99,
+        "image": "https://placehold.co/200?text=Office",
+        "category": "Office"
+    },
+    {
+        "id": 141,
+        "title": "Organic Pasta",
+        "price": 3.99,
+        "image": "https://placehold.co/200?text=Grocery",
+        "category": "Grocery"
+    },
+    {
+        "id": 142,
+        "title": "Olive Oil Bottle",
+        "price": 7.99,
+        "image": "https://placehold.co/200?text=Grocery",
+        "category": "Grocery"
+    },
+    {
+        "id": 143,
+        "title": "Granola Bars (12 Pack)",
+        "price": 5.99,
+        "image": "https://placehold.co/200?text=Grocery",
+        "category": "Grocery"
+    },
+    {
+        "id": 144,
+        "title": "Ground Coffee",
+        "price": 8.99,
+        "image": "https://placehold.co/200?text=Grocery",
+        "category": "Grocery"
+    },
+    {
+        "id": 145,
+        "title": "Bottled Water (24 Pack)",
+        "price": 4.99,
+        "image": "https://placehold.co/200?text=Grocery",
+        "category": "Grocery"
+    },
+    {
+        "id": 146,
+        "title": "Organic Honey",
+        "price": 6.99,
+        "image": "https://placehold.co/200?text=Grocery",
+        "category": "Grocery"
+    },
+    {
+        "id": 147,
+        "title": "Peanut Butter Jar",
+        "price": 3.99,
+        "image": "https://placehold.co/200?text=Grocery",
+        "category": "Grocery"
+    },
+    {
+        "id": 148,
+        "title": "Cereal Box",
+        "price": 4.49,
+        "image": "https://placehold.co/200?text=Grocery",
+        "category": "Grocery"
+    },
+    {
+        "id": 149,
+        "title": "Tomato Sauce",
+        "price": 2.99,
+        "image": "https://placehold.co/200?text=Grocery",
+        "category": "Grocery"
+    },
+    {
+        "id": 150,
+        "title": "Rice Bag 5lb",
+        "price": 6.49,
+        "image": "https://placehold.co/200?text=Grocery",
+        "category": "Grocery"
+    },
+    {
+        "id": 151,
+        "title": "Hammer",
+        "price": 9.99,
+        "image": "https://placehold.co/200?text=Tools",
+        "category": "Tools"
+    },
+    {
+        "id": 152,
+        "title": "Screwdriver Set",
+        "price": 14.99,
+        "image": "https://placehold.co/200?text=Tools",
+        "category": "Tools"
+    },
+    {
+        "id": 153,
+        "title": "Electric Drill",
+        "price": 49.99,
+        "image": "https://placehold.co/200?text=Tools",
+        "category": "Tools"
+    },
+    {
+        "id": 154,
+        "title": "Measuring Tape",
+        "price": 6.99,
+        "image": "https://placehold.co/200?text=Tools",
+        "category": "Tools"
+    },
+    {
+        "id": 155,
+        "title": "Toolbox Organizer",
+        "price": 19.99,
+        "image": "https://placehold.co/200?text=Tools",
+        "category": "Tools"
+    },
+    {
+        "id": 156,
+        "title": "Pliers Set",
+        "price": 12.99,
+        "image": "https://placehold.co/200?text=Tools",
+        "category": "Tools"
+    },
+    {
+        "id": 157,
+        "title": "Wrench Kit",
+        "price": 22.99,
+        "image": "https://placehold.co/200?text=Tools",
+        "category": "Tools"
+    },
+    {
+        "id": 158,
+        "title": "Stud Finder",
+        "price": 17.99,
+        "image": "https://placehold.co/200?text=Tools",
+        "category": "Tools"
+    },
+    {
+        "id": 159,
+        "title": "Utility Knife",
+        "price": 5.99,
+        "image": "https://placehold.co/200?text=Tools",
+        "category": "Tools"
+    },
+    {
+        "id": 160,
+        "title": "Safety Goggles",
+        "price": 8.99,
+        "image": "https://placehold.co/200?text=Tools",
+        "category": "Tools"
+    },
+    {
+        "id": 161,
+        "title": "Vitamin C Tablets",
+        "price": 7.99,
+        "image": "https://placehold.co/200?text=Health",
+        "category": "Health"
+    },
+    {
+        "id": 162,
+        "title": "First Aid Kit",
+        "price": 14.99,
+        "image": "https://placehold.co/200?text=Health",
+        "category": "Health"
+    },
+    {
+        "id": 163,
+        "title": "Digital Thermometer",
+        "price": 9.99,
+        "image": "https://placehold.co/200?text=Health",
+        "category": "Health"
+    },
+    {
+        "id": 164,
+        "title": "Pain Relief Cream",
+        "price": 6.99,
+        "image": "https://placehold.co/200?text=Health",
+        "category": "Health"
+    },
+    {
+        "id": 165,
+        "title": "Hand Sanitizer",
+        "price": 3.99,
+        "image": "https://placehold.co/200?text=Health",
+        "category": "Health"
+    },
+    {
+        "id": 166,
+        "title": "Blood Pressure Monitor",
+        "price": 29.99,
+        "image": "https://placehold.co/200?text=Health",
+        "category": "Health"
+    },
+    {
+        "id": 167,
+        "title": "Protein Powder",
+        "price": 24.99,
+        "image": "https://placehold.co/200?text=Health",
+        "category": "Health"
+    },
+    {
+        "id": 168,
+        "title": "Allergy Relief Tablets",
+        "price": 8.99,
+        "image": "https://placehold.co/200?text=Health",
+        "category": "Health"
+    },
+    {
+        "id": 169,
+        "title": "Heating Pad",
+        "price": 19.99,
+        "image": "https://placehold.co/200?text=Health",
+        "category": "Health"
+    },
+    {
+        "id": 170,
+        "title": "Sleep Aid Gummies",
+        "price": 11.99,
+        "image": "https://placehold.co/200?text=Health",
+        "category": "Health"
+    },
+    {
+        "id": 171,
+        "title": "Acoustic Guitar",
+        "price": 89.99,
+        "image": "https://placehold.co/200?text=Music",
+        "category": "Music"
+    },
+    {
+        "id": 172,
+        "title": "Electric Keyboard",
+        "price": 119.99,
+        "image": "https://placehold.co/200?text=Music",
+        "category": "Music"
+    },
+    {
+        "id": 173,
+        "title": "Drum Sticks",
+        "price": 7.99,
+        "image": "https://placehold.co/200?text=Music",
+        "category": "Music"
+    },
+    {
+        "id": 174,
+        "title": "Microphone Stand",
+        "price": 22.99,
+        "image": "https://placehold.co/200?text=Music",
+        "category": "Music"
+    },
+    {
+        "id": 175,
+        "title": "Guitar Strings",
+        "price": 9.99,
+        "image": "https://placehold.co/200?text=Music",
+        "category": "Music"
+    },
+    {
+        "id": 176,
+        "title": "Portable Speaker Amp",
+        "price": 49.99,
+        "image": "https://placehold.co/200?text=Music",
+        "category": "Music"
+    },
+    {
+        "id": 177,
+        "title": "Violin Rosin",
+        "price": 5.99,
+        "image": "https://placehold.co/200?text=Music",
+        "category": "Music"
+    },
+    {
+        "id": 178,
+        "title": "Studio Headphones",
+        "price": 59.99,
+        "image": "https://placehold.co/200?text=Music",
+        "category": "Music"
+    },
+    {
+        "id": 179,
+        "title": "Ukulele Starter Kit",
+        "price": 34.99,
+        "image": "https://placehold.co/200?text=Music",
+        "category": "Music"
+    },
+    {
+        "id": 180,
+        "title": "Sheet Music Stand",
+        "price": 14.99,
+        "image": "https://placehold.co/200?text=Music",
+        "category": "Music"
+    },
+    {
+        "id": 181,
+        "title": "Action Movie DVD",
+        "price": 9.99,
+        "image": "https://placehold.co/200?text=Movies",
+        "category": "Movies"
+    },
+    {
+        "id": 182,
+        "title": "Comedy Movie Blu-ray",
+        "price": 12.99,
+        "image": "https://placehold.co/200?text=Movies",
+        "category": "Movies"
+    },
+    {
+        "id": 183,
+        "title": "Drama Film Collection",
+        "price": 19.99,
+        "image": "https://placehold.co/200?text=Movies",
+        "category": "Movies"
+    },
+    {
+        "id": 184,
+        "title": "Sci-Fi Movie Set",
+        "price": 24.99,
+        "image": "https://placehold.co/200?text=Movies",
+        "category": "Movies"
+    },
+    {
+        "id": 185,
+        "title": "Kids Animated Film",
+        "price": 7.99,
+        "image": "https://placehold.co/200?text=Movies",
+        "category": "Movies"
+    },
+    {
+        "id": 186,
+        "title": "Horror Movie DVD",
+        "price": 8.99,
+        "image": "https://placehold.co/200?text=Movies",
+        "category": "Movies"
+    },
+    {
+        "id": 187,
+        "title": "Romantic Comedy Pack",
+        "price": 14.99,
+        "image": "https://placehold.co/200?text=Movies",
+        "category": "Movies"
+    },
+    {
+        "id": 188,
+        "title": "Documentary Series",
+        "price": 17.99,
+        "image": "https://placehold.co/200?text=Movies",
+        "category": "Movies"
+    },
+    {
+        "id": 189,
+        "title": "Classic Film Collection",
+        "price": 29.99,
+        "image": "https://placehold.co/200?text=Movies",
+        "category": "Movies"
+    },
+    {
+        "id": 190,
+        "title": "Superhero Movie Blu-ray",
+        "price": 13.99,
+        "image": "https://placehold.co/200?text=Movies",
+        "category": "Movies"
+    },
+    {
+        "id": 191,
+        "title": "Gold Necklace",
+        "price": 79.99,
+        "image": "https://placehold.co/200?text=Jewelry",
+        "category": "Jewelry"
+    },
+    {
+        "id": 192,
+        "title": "Silver Bracelet",
+        "price": 29.99,
+        "image": "https://placehold.co/200?text=Jewelry",
+        "category": "Jewelry"
+    },
+    {
+        "id": 193,
+        "title": "Diamond Earrings",
+        "price": 149.99,
+        "image": "https://placehold.co/200?text=Jewelry",
+        "category": "Jewelry"
+    },
+    {
+        "id": 194,
+        "title": "Pearl Pendant",
+        "price": 59.99,
+        "image": "https://placehold.co/200?text=Jewelry",
+        "category": "Jewelry"
+    },
+    {
+        "id": 195,
+        "title": "Men's Wristwatch",
+        "price": 89.99,
+        "image": "https://placehold.co/200?text=Jewelry",
+        "category": "Jewelry"
+    },
+    {
+        "id": 196,
+        "title": "Charm Bracelet",
+        "price": 19.99,
+        "image": "https://placehold.co/200?text=Jewelry",
+        "category": "Jewelry"
+    },
+    {
+        "id": 197,
+        "title": "Gold Ring",
+        "price": 129.99,
+        "image": "https://placehold.co/200?text=Jewelry",
+        "category": "Jewelry"
+    },
+    {
+        "id": 198,
+        "title": "Stud Earrings",
+        "price": 14.99,
+        "image": "https://placehold.co/200?text=Jewelry",
+        "category": "Jewelry"
+    },
+    {
+        "id": 199,
+        "title": "Men's Chain Necklace",
+        "price": 39.99,
+        "image": "https://placehold.co/200?text=Jewelry",
+        "category": "Jewelry"
+    },
+    {
+        "id": 200,
+        "title": "Women's Luxury Watch",
+        "price": 159.99,
+        "image": "https://placehold.co/200?text=Jewelry",
+        "category": "Jewelry"
+    },
+    {
+        "id": 151,
+        "title": "Hammer",
+        "price": 9.99,
+        "image": "https://placehold.co/200?text=Tools",
+        "category": "Tools"
+    },
+    {
+        "id": 152,
+        "title": "Screwdriver Set",
+        "price": 14.99,
+        "image": "https://placehold.co/200?text=Tools",
+        "category": "Tools"
+    },
+    {
+        "id": 153,
+        "title": "Electric Drill",
+        "price": 49.99,
+        "image": "https://placehold.co/200?text=Tools",
+        "category": "Tools"
+    },
+    {
+        "id": 154,
+        "title": "Measuring Tape",
+        "price": 6.99,
+        "image": "https://placehold.co/200?text=Tools",
+        "category": "Tools"
+    },
+    {
+        "id": 155,
+        "title": "Toolbox Organizer",
+        "price": 19.99,
+        "image": "https://placehold.co/200?text=Tools",
+        "category": "Tools"
+    },
+    {
+        "id": 156,
+        "title": "Pliers Set",
+        "price": 12.99,
+        "image": "https://placehold.co/200?text=Tools",
+        "category": "Tools"
+    },
+    {
+        "id": 157,
+        "title": "Wrench Kit",
+        "price": 22.99,
+        "image": "https://placehold.co/200?text=Tools",
+        "category": "Tools"
+    },
+    {
+        "id": 158,
+        "title": "Stud Finder",
+        "price": 17.99,
+        "image": "https://placehold.co/200?text=Tools",
+        "category": "Tools"
+    },
+    {
+        "id": 159,
+        "title": "Utility Knife",
+        "price": 5.99,
+        "image": "https://placehold.co/200?text=Tools",
+        "category": "Tools"
+    },
+    {
+        "id": 160,
+        "title": "Safety Goggles",
+        "price": 8.99,
+        "image": "https://placehold.co/200?text=Tools",
+        "category": "Tools"
+    },
+    {
+        "id": 161,
+        "title": "Vitamin C Tablets",
+        "price": 7.99,
+        "image": "https://placehold.co/200?text=Health",
+        "category": "Health"
+    },
+    {
+        "id": 162,
+        "title": "First Aid Kit",
+        "price": 14.99,
+        "image": "https://placehold.co/200?text=Health",
+        "category": "Health"
+    },
+    {
+        "id": 163,
+        "title": "Digital Thermometer",
+        "price": 9.99,
+        "image": "https://placehold.co/200?text=Health",
+        "category": "Health"
+    },
+    {
+        "id": 164,
+        "title": "Pain Relief Cream",
+        "price": 6.99,
+        "image": "https://placehold.co/200?text=Health",
+        "category": "Health"
+    },
+    {
+        "id": 165,
+        "title": "Hand Sanitizer",
+        "price": 3.99,
+        "image": "https://placehold.co/200?text=Health",
+        "category": "Health"
+    },
+    {
+        "id": 166,
+        "title": "Blood Pressure Monitor",
+        "price": 29.99,
+        "image": "https://placehold.co/200?text=Health",
+        "category": "Health"
+    },
+    {
+        "id": 167,
+        "title": "Protein Powder",
+        "price": 24.99,
+        "image": "https://placehold.co/200?text=Health",
+        "category": "Health"
+    },
+    {
+        "id": 168,
+        "title": "Allergy Relief Tablets",
+        "price": 8.99,
+        "image": "https://placehold.co/200?text=Health",
+        "category": "Health"
+    },
+    {
+        "id": 169,
+        "title": "Heating Pad",
+        "price": 19.99,
+        "image": "https://placehold.co/200?text=Health",
+        "category": "Health"
+    },
+    {
+        "id": 170,
+        "title": "Sleep Aid Gummies",
+        "price": 11.99,
+        "image": "https://placehold.co/200?text=Health",
+        "category": "Health"
+    },
+    {
+        "id": 171,
+        "title": "Acoustic Guitar",
+        "price": 89.99,
+        "image": "https://placehold.co/200?text=Music",
+        "category": "Music"
+    },
+    {
+        "id": 172,
+        "title": "Electric Keyboard",
+        "price": 119.99,
+        "image": "https://placehold.co/200?text=Music",
+        "category": "Music"
+    },
+    {
+        "id": 173,
+        "title": "Drum Sticks",
+        "price": 7.99,
+        "image": "https://placehold.co/200?text=Music",
+        "category": "Music"
+    },
+    {
+        "id": 174,
+        "title": "Microphone Stand",
+        "price": 22.99,
+        "image": "https://placehold.co/200?text=Music",
+        "category": "Music"
+    },
+    {
+        "id": 175,
+        "title": "Guitar Strings",
+        "price": 9.99,
+        "image": "https://placehold.co/200?text=Music",
+        "category": "Music"
+    },
+    {
+        "id": 176,
+        "title": "Portable Speaker Amp",
+        "price": 49.99,
+        "image": "https://placehold.co/200?text=Music",
+        "category": "Music"
+    },
+    {
+        "id": 177,
+        "title": "Violin Rosin",
+        "price": 5.99,
+        "image": "https://placehold.co/200?text=Music",
+        "category": "Music"
+    },
+    {
+        "id": 178,
+        "title": "Studio Headphones",
+        "price": 59.99,
+        "image": "https://placehold.co/200?text=Music",
+        "category": "Music"
+    },
+    {
+        "id": 179,
+        "title": "Ukulele Starter Kit",
+        "price": 34.99,
+        "image": "https://placehold.co/200?text=Music",
+        "category": "Music"
+    },
+    {
+        "id": 180,
+        "title": "Sheet Music Stand",
+        "price": 14.99,
+        "image": "https://placehold.co/200?text=Music",
+        "category": "Music"
+    },
+    {
+        "id": 181,
+        "title": "Action Movie DVD",
+        "price": 9.99,
+        "image": "https://placehold.co/200?text=Movies",
+        "category": "Movies"
+    },
+    {
+        "id": 182,
+        "title": "Comedy Movie Blu-ray",
+        "price": 12.99,
+        "image": "https://placehold.co/200?text=Movies",
+        "category": "Movies"
+    },
+    {
+        "id": 183,
+        "title": "Drama Film Collection",
+        "price": 19.99,
+        "image": "https://placehold.co/200?text=Movies",
+        "category": "Movies"
+    },
+    {
+        "id": 184,
+        "title": "Sci-Fi Movie Set",
+        "price": 24.99,
+        "image": "https://placehold.co/200?text=Movies",
+        "category": "Movies"
+    },
+    {
+        "id": 185,
+        "title": "Kids Animated Film",
+        "price": 7.99,
+        "image": "https://placehold.co/200?text=Movies",
+        "category": "Movies"
+    },
+    {
+        "id": 186,
+        "title": "Horror Movie DVD",
+        "price": 8.99,
+        "image": "https://placehold.co/200?text=Movies",
+        "category": "Movies"
+    },
+    {
+        "id": 187,
+        "title": "Romantic Comedy Pack",
+        "price": 14.99,
+        "image": "https://placehold.co/200?text=Movies",
+        "category": "Movies"
+    },
+    {
+        "id": 188,
+        "title": "Documentary Series",
+        "price": 17.99,
+        "image": "https://placehold.co/200?text=Movies",
+        "category": "Movies"
+    },
+    {
+        "id": 189,
+        "title": "Classic Film Collection",
+        "price": 29.99,
+        "image": "https://placehold.co/200?text=Movies",
+        "category": "Movies"
+    },
+    {
+        "id": 190,
+        "title": "Superhero Movie Blu-ray",
+        "price": 13.99,
+        "image": "https://placehold.co/200?text=Movies",
+        "category": "Movies"
+    },
+    {
+        "id": 191,
+        "title": "Gold Necklace",
+        "price": 79.99,
+        "image": "https://placehold.co/200?text=Jewelry",
+        "category": "Jewelry"
+    },
+    {
+        "id": 192,
+        "title": "Silver Bracelet",
+        "price": 29.99,
+        "image": "https://placehold.co/200?text=Jewelry",
+        "category": "Jewelry"
+    },
+    {
+        "id": 193,
+        "title": "Diamond Earrings",
+        "price": 149.99,
+        "image": "https://placehold.co/200?text=Jewelry",
+        "category": "Jewelry"
+    },
+    {
+        "id": 194,
+        "title": "Pearl Pendant",
+        "price": 59.99,
+        "image": "https://placehold.co/200?text=Jewelry",
+        "category": "Jewelry"
+    },
+    {
+        "id": 195,
+        "title": "Men's Wristwatch",
+        "price": 89.99,
+        "image": "https://placehold.co/200?text=Jewelry",
+        "category": "Jewelry"
+    },
+    {
+        "id": 196,
+        "title": "Charm Bracelet",
+        "price": 19.99,
+        "image": "https://placehold.co/200?text=Jewelry",
+        "category": "Jewelry"
+    },
+    {
+        "id": 197,
+        "title": "Gold Ring",
+        "price": 129.99,
+        "image": "https://placehold.co/200?text=Jewelry",
+        "category": "Jewelry"
+    },
+    {
+        "id": 198,
+        "title": "Stud Earrings",
+        "price": 14.99,
+        "image": "https://placehold.co/200?text=Jewelry",
+        "category": "Jewelry"
+    },
+    {
+        "id": 199,
+        "title": "Men's Chain Necklace",
+        "price": 39.99,
+        "image": "https://placehold.co/200?text=Jewelry",
+        "category": "Jewelry"
+    },
+    {
+        "id": 200,
+        "title": "Women's Luxury Watch",
+        "price": 159.99,
+        "image": "https://placehold.co/200?text=Jewelry",
+        "category": "Jewelry"
+    },
+    {
+        "id": 284,
+        "title": "Car Floor Mats",
+        "price": 29.99,
+        "image": "https://placehold.co/200?text=Automotive",
+        "category": "Automotive"
+    },
+    {
+        "id": 285,
+        "title": "Windshield Wipers",
+        "price": 12.99,
+        "image": "https://placehold.co/200?text=Automotive",
+        "category": "Automotive"
+    },
+    {
+        "id": 286,
+        "title": "Car Battery Charger",
+        "price": 49.99,
+        "image": "https://placehold.co/200?text=Automotive",
+        "category": "Automotive"
+    },
+    {
+        "id": 287,
+        "title": "Car Cleaning Microfiber Cloths",
+        "price": 7.99,
+        "image": "https://placehold.co/200?text=Automotive",
+        "category": "Automotive"
+    },
+    {
+        "id": 288,
+        "title": "Steering Wheel Cover",
+        "price": 14.99,
+        "image": "https://placehold.co/200?text=Automotive",
+        "category": "Automotive"
+    },
+    {
+        "id": 289,
+        "title": "Car Trunk Organizer",
+        "price": 19.99,
+        "image": "https://placehold.co/200?text=Automotive",
+        "category": "Automotive"
+    },
+    {
+        "id": 290,
+        "title": "LED Interior Car Lights",
+        "price": 9.99,
+        "image": "https://placehold.co/200?text=Automotive",
+        "category": "Automotive"
+    },
+    {
+        "id": 291,
+        "title": "Car Tire Inflator",
+        "price": 34.99,
+        "image": "https://placehold.co/200?text=Automotive",
+        "category": "Automotive"
+    },
+    {
+        "id": 292,
+        "title": "Car Window Cleaner",
+        "price": 6.99,
+        "image": "https://placehold.co/200?text=Automotive",
+        "category": "Automotive"
+    },
+    {
+        "id": 293,
+        "title": "Car Seat Gap Filler",
+        "price": 11.99,
+        "image": "https://placehold.co/200?text=Automotive",
+        "category": "Automotive"
+    },
+    {
+        "id": 294,
+        "title": "Outdoor Garden Netting",
+        "price": 9.99,
+        "image": "https://placehold.co/200?text=Garden",
+        "category": "Garden"
+    },
+    {
+        "id": 295,
+        "title": "Plant Watering Spikes",
+        "price": 5.99,
+        "image": "https://placehold.co/200?text=Garden",
+        "category": "Garden"
+    },
+    {
+        "id": 296,
+        "title": "Garden Hose Nozzle",
+        "price": 8.99,
+        "image": "https://placehold.co/200?text=Garden",
+        "category": "Garden"
+    },
+    {
+        "id": 297,
+        "title": "Outdoor Plant Stand",
+        "price": 24.99,
+        "image": "https://placehold.co/200?text=Garden",
+        "category": "Garden"
+    },
+    {
+        "id": 298,
+        "title": "Garden Tool Set",
+        "price": 19.99,
+        "image": "https://placehold.co/200?text=Garden",
+        "category": "Garden"
+    },
+    {
+        "id": 299,
+        "title": "Outdoor Wind Chimes",
+        "price": 12.99,
+        "image": "https://placehold.co/200?text=Garden",
+        "category": "Garden"
+    },
+    {
+        "id": 300,
+        "title": "Garden Sprayer Bottle",
+        "price": 6.99,
+        "image": "https://placehold.co/200?text=Garden",
+        "category": "Garden"
+    }
+]

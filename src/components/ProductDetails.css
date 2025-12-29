@@ -1,0 +1,57 @@
+.product-details {
+    max-width: 800px;
+    margin: auto;
+    padding: 20px;
+}
+
+.product-header {
+    display: flex;
+    gap: 30px;
+}
+
+.product-header img {
+    width: 300px;
+    border-radius: 10px;
+}
+
+.info h1 {
+    margin-bottom: 10px;
+}
+
+.price {
+    font-size: 1.4rem;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+.category {
+    font-size: 20px;
+}
+
+.rating .star {
+    color: #ccc;
+    font-size: 1.7rem;
+}
+
+.rating .filled {
+    color: gold;
+}
+
+.reviews {
+    padding: 20px;
+    font-size: 1.2rem;
+}
+
+.review {
+    padding: 10px;
+    margin-bottom: 10px;
+}
+
+.review .header {
+    display: flex;
+    justify-content: space-between;
+}
+
+.review-rating .star {
+    color: gold;
+}
